@@ -1,0 +1,13 @@
+{
+  "sha": "239e8469223b06b226ea625dc187860a51d75257",
+  "date": "2026-12-05",
+  "entries": {
+    "loop-closure/NewCollege": {
+      "metrics": {
+        "recall": 79.48
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-05"
+    }
+  }
+}

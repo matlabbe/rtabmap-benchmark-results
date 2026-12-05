@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "sha": "239e8469223b06b226ea625dc187860a51d75257",
+    "label": "master",
+    "pr": "",
+    "suite": "smoke",
+    "parameters": "",
+    "date": "2026-12-05",
+    "run_id": "2026-12-05_239e846_master_1"
+  },
+  "results": [
+    {
+      "suite": "smoke",
+      "sequence": "version",
+      "status": "ok",
+      "time_s": 5,
+      "metrics": {}
+    },
+    {
+      "suite": "loop-closure",
+      "sequence": "NewCollege",
+      "status": "ok",
+      "time_s": 39,
+      "metrics": {
+        "recall": 79.48
+      }
+    }
+  ]
+}
