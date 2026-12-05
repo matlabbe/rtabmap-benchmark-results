@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTAB-Map Benchmarks</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --border: #d0d7de; --card: #f6f8fa; --accent: #0969da; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #8d96a0; --border: #30363d; --card: #161b22; --accent: #4493f8; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6em; margin: 0 0 4px; }
+  h2 { font-size: 1.15em; margin: 32px 0 8px; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+  p.muted, .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 12px; min-width: 0; }
+  .card h3 { font-size: 0.95em; margin: 0 0 8px; }
+  .card canvas { width: 100% !important; height: 200px !important; }
+  .empty { padding: 32px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>RTAB-Map benchmarks</h1>
+  <p class="muted">Weekly runs of <a href="https://github.com/introlab/rtabmap">introlab/rtabmap</a> master on macOS (Apple Silicon).
+    Results of every run: <a href="https://github.com/matlabbe/rtabmap-benchmark-results/tree/main/runs">runs/</a>.</p>
+  <div id="content"><p class="empty muted">Loading…</p></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(async () => {
+  const content = document.getElementById("content");
+  let history;
+  try {
+    const res = await fetch("history/master.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    history = await res.json();
+  } catch (e) {
+    content.innerHTML = '<p class="empty muted">No master results yet.</p>';
+    return;
+  }
+  const runs = history.runs || [];
+  const metrics = history.metrics || {};
+  if (!runs.length) { content.innerHTML = '<p class="empty muted">No master results yet.</p>'; return; }
+
+  // series[suite][sequence][metric] = [{x: run index, y, sha, date, run_id}]
+  const series = {};
+  runs.forEach((run, i) => {
+    for (const [key, values] of Object.entries(run.results || {})) {
+      const [suite, sequence] = key.split("/");
+      for (const [metric, y] of Object.entries(values)) {
+        if (typeof y !== "number") continue;
+        ((series[suite] ??= {})[sequence] ??= {})[metric] ??= [];
+        series[suite][sequence][metric].push({ x: i, y, sha: run.sha, date: run.date, run_id: run.run_id });
+      }
+    }
+  });
+
+  const css = getComputedStyle(document.documentElement);
+  const color = name => css.getPropertyValue(name).trim();
+  const labels = runs.map(r => `${r.date} ${r.sha.slice(0, 7)}`);
+  content.innerHTML = "";
+  const order = ["loop-closure", "kitti", "euroc", "tum"];
+  const suites = Object.keys(series).sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99);
+  for (const suite of suites) {
+    const h2 = document.createElement("h2"); h2.textContent = suite; content.appendChild(h2);
+    const grid = document.createElement("div"); grid.className = "grid"; content.appendChild(grid);
+    for (const sequence of Object.keys(series[suite]).sort()) {
+      for (const [metric, points] of Object.entries(series[suite][sequence])) {
+        const m = metrics[metric] || { label: metric, unit: "", higher_is_better: false };
+        const card = document.createElement("div"); card.className = "card";
+        const h3 = document.createElement("h3");
+        h3.textContent = `${sequence} · ${m.label} (${m.unit}, ${m.higher_is_better ? "higher" : "lower"} is better)`;
+        const canvas = document.createElement("canvas");
+        card.append(h3, canvas); grid.appendChild(card);
+        new Chart(canvas, {
+          type: "line",
+          data: { labels, datasets: [{ data: points, parsing: false, borderColor: color("--accent"),
+                  backgroundColor: color("--accent"), pointRadius: 3, tension: 0 }] },
+          options: {
+            animation: false, maintainAspectRatio: false,
+            plugins: { legend: { display: false },
+              tooltip: { callbacks: { title: items => labels[items[0].parsed.x],
+                                      label: item => `${item.parsed.y} ${m.unit}` } } },
+            scales: {
+              x: { type: "linear", ticks: { color: color("--muted"), callback: v => Number.isInteger(v) ? (labels[v] || "").split(" ")[0] : "" },
+                   grid: { color: color("--border") } },
+              y: { ticks: { color: color("--muted") }, grid: { color: color("--border") } }
+            },
+            onClick: (evt, elements) => {
+              if (elements.length) {
+                const p = points[elements[0].index];
+                window.open(`https://github.com/matlabbe/rtabmap-benchmark-results/tree/main/runs/${p.run_id}`, "_blank");
+              }
+            }
+          }
+        });
+      }
+    }
+  }
+})();
+</script>
+</body>
+</html>

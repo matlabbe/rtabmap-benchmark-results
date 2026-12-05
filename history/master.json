@@ -1,0 +1,50 @@
+{
+ "runs": [
+  {
+   "sha": "239e8469223b06b226ea625dc187860a51d75257",
+   "date": "2026-12-05",
+   "run_id": "2026-12-05_239e846_master_3",
+   "results": {
+    "smoke/version": {
+     "time_s": 5
+    },
+    "loop-closure/NewCollege": {
+     "recall": 80.6,
+     "time_s": 37
+    }
+   }
+  }
+ ],
+ "metrics": {
+  "recall": {
+   "label": "Recall@100%P",
+   "unit": "%",
+   "higher_is_better": true
+  },
+  "t_err": {
+   "label": "KITTI t_err",
+   "unit": "%",
+   "higher_is_better": false
+  },
+  "r_err": {
+   "label": "KITTI r_err",
+   "unit": "deg/m",
+   "higher_is_better": false
+  },
+  "trans_rmse": {
+   "label": "Trans. RMSE",
+   "unit": "m",
+   "higher_is_better": false
+  },
+  "rot_rmse": {
+   "label": "Rot. RMSE",
+   "unit": "deg",
+   "higher_is_better": false
+  },
+  "time_s": {
+   "label": "Time",
+   "unit": "s",
+   "higher_is_better": false
+  }
+ }
+}
