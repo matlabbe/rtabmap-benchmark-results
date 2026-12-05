@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "sha": "3ac3862673681d4df7d2f00258f3f40e206e441a",
+    "label": "pr1860",
+    "pr": "1860",
+    "suite": "loop-closure",
+    "parameters": "",
+    "date": "2026-12-05",
+    "run_id": "2026-12-05_3ac3862_pr1860_4"
+  },
+  "results": [
+    {
+      "suite": "loop-closure",
+      "sequence": "NewCollege",
+      "status": "ok",
+      "time_s": 40,
+      "metrics": {
+        "recall": 78.73
+      }
+    },
+    {
+      "suite": "loop-closure",
+      "sequence": "CityCentre",
+      "status": "ok",
+      "time_s": 42,
+      "metrics": {
+        "recall": 81.11
+      }
+    },
+    {
+      "suite": "loop-closure",
+      "sequence": "UdeS_1Hz",
+      "status": "ok",
+      "time_s": 269,
+      "metrics": {
+        "recall": 3.31
+      }
+    }
+  ]
+}
