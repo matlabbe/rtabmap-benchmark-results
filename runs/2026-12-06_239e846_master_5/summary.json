@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "sha": "239e8469223b06b226ea625dc187860a51d75257",
+    "label": "master",
+    "pr": "",
+    "suite": "all",
+    "parameters": "",
+    "date": "2026-12-06",
+    "run_id": "2026-12-06_239e846_master_5"
+  },
+  "results": [
+    {
+      "suite": "loop-closure",
+      "sequence": "NewCollege",
+      "status": "ok",
+      "time_s": 40,
+      "metrics": {
+        "recall": 80.22
+      }
+    },
+    {
+      "suite": "loop-closure",
+      "sequence": "CityCentre",
+      "status": "ok",
+      "time_s": 41,
+      "metrics": {
+        "recall": 77.54
+      }
+    },
+    {
+      "suite": "loop-closure",
+      "sequence": "UdeS_1Hz",
+      "status": "ok",
+      "time_s": 316,
+      "metrics": {
+        "recall": 2.09
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "00",
+      "status": "ok",
+      "time_s": 228,
+      "metrics": {
+        "t_err": 0.695144,
+        "r_err": 0.002834,
+        "trans_rmse": 1.108295
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "01",
+      "status": "ok",
+      "time_s": 53,
+      "metrics": {
+        "t_err": 3.789882,
+        "r_err": 0.002884,
+        "trans_rmse": 32.880173
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "02",
+      "status": "ok",
+      "time_s": 229,
+      "metrics": {
+        "t_err": 0.850349,
+        "r_err": 0.002742,
+        "trans_rmse": 5.471302
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "03",
+      "status": "ok",
+      "time_s": 41,
+      "metrics": {
+        "t_err": 1.065296,
+        "r_err": 0.003336,
+        "trans_rmse": 1.454708
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "04",
+      "status": "ok",
+      "time_s": 16,
+      "metrics": {
+        "t_err": 1.5962,
+        "r_err": 0.001224,
+        "trans_rmse": 1.729104
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "05",
+      "status": "ok",
+      "time_s": 139,
+      "metrics": {
+        "t_err": 0.74459,
+        "r_err": 0.001945,
+        "trans_rmse": 1.712576
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "06",
+      "status": "ok",
+      "time_s": 57,
+      "metrics": {
+        "t_err": 1.004927,
+        "r_err": 0.00185,
+        "trans_rmse": 2.064573
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "07",
+      "status": "ok",
+      "time_s": 56,
+      "metrics": {
+        "t_err": 0.578458,
+        "r_err": 0.003271,
+        "trans_rmse": 0.525521
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "08",
+      "status": "ok",
+      "time_s": 197,
+      "metrics": {
+        "t_err": 1.190522,
+        "r_err": 0.00306,
+        "trans_rmse": 3.632799
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "09",
+      "status": "ok",
+      "time_s": 78,
+      "metrics": {
+        "t_err": 1.317011,
+        "r_err": 0.002925,
+        "trans_rmse": 3.210235
+      }
+    },
+    {
+      "suite": "kitti",
+      "sequence": "10",
+      "status": "ok",
+      "time_s": 60,
+      "metrics": {
+        "t_err": 0.594169,
+        "r_err": 0.00277,
+        "trans_rmse": 1.002018
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "MH_01_easy",
+      "status": "ok",
+      "time_s": 194,
+      "metrics": {
+        "trans_rmse": 0.025595,
+        "rot_rmse": 1.375768
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "MH_02_easy",
+      "status": "ok",
+      "time_s": 157,
+      "metrics": {
+        "trans_rmse": 0.01603,
+        "rot_rmse": 1.147984
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "MH_03_medium",
+      "status": "ok",
+      "time_s": 139,
+      "metrics": {
+        "trans_rmse": 0.045763,
+        "rot_rmse": 1.509481
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "MH_04_difficult",
+      "status": "ok",
+      "time_s": 102,
+      "metrics": {
+        "trans_rmse": 0.136401,
+        "rot_rmse": 2.031893
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "MH_05_difficult",
+      "status": "ok",
+      "time_s": 114,
+      "metrics": {
+        "trans_rmse": 0.091737,
+        "rot_rmse": 0.930261
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V1_01_easy",
+      "status": "ok",
+      "time_s": 153,
+      "metrics": {
+        "trans_rmse": 0.076384,
+        "rot_rmse": 4.712035
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V1_02_medium",
+      "status": "ok",
+      "time_s": 82,
+      "metrics": {
+        "trans_rmse": 0.048329,
+        "rot_rmse": 3.132314
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V1_03_difficult",
+      "status": "ok",
+      "time_s": 111,
+      "metrics": {
+        "trans_rmse": 0.239542,
+        "rot_rmse": 5.327697
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V2_01_easy",
+      "status": "ok",
+      "time_s": 116,
+      "metrics": {
+        "trans_rmse": 0.099419,
+        "rot_rmse": 1.756522
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V2_02_medium",
+      "status": "ok",
+      "time_s": 119,
+      "metrics": {
+        "trans_rmse": 0.305673,
+        "rot_rmse": 3.869367
+      }
+    },
+    {
+      "suite": "euroc",
+      "sequence": "V2_03_difficult",
+      "status": "ok",
+      "time_s": 88,
+      "metrics": {
+        "trans_rmse": 0.0,
+        "rot_rmse": 0.0
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg1_360",
+      "status": "ok",
+      "time_s": 38,
+      "metrics": {
+        "trans_rmse": 0.358199,
+        "rot_rmse": 37.879742
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg1_desk",
+      "status": "ok",
+      "time_s": 31,
+      "metrics": {
+        "trans_rmse": 0.035807,
+        "rot_rmse": 2.957703
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg1_desk2",
+      "status": "ok",
+      "time_s": 32,
+      "metrics": {
+        "trans_rmse": 0.049115,
+        "rot_rmse": 2.893728
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg1_room",
+      "status": "ok",
+      "time_s": 67,
+      "metrics": {
+        "trans_rmse": 0.121959,
+        "rot_rmse": 3.878438
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg1_rpy",
+      "status": "ok",
+      "time_s": 37,
+      "metrics": {
+        "trans_rmse": 0.097701,
+        "rot_rmse": 17.28224
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg2_desk",
+      "status": "ok",
+      "time_s": 147,
+      "metrics": {
+        "trans_rmse": 0.116076,
+        "rot_rmse": 1.517246
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg2_xyz",
+      "status": "ok",
+      "time_s": 185,
+      "metrics": {
+        "trans_rmse": 0.015425,
+        "rot_rmse": 1.90373
+      }
+    },
+    {
+      "suite": "tum",
+      "sequence": "rgbd_dataset_freiburg3_long_office_household",
+      "status": "ok",
+      "time_s": 124,
+      "metrics": {
+        "trans_rmse": 0.023267,
+        "rot_rmse": 1.016599
+      }
+    }
+  ]
+}

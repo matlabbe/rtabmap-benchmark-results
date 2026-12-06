@@ -1,13 +1,278 @@
 {
   "sha": "239e8469223b06b226ea625dc187860a51d75257",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "entries": {
     "loop-closure/NewCollege": {
       "metrics": {
-        "recall": 80.6
+        "recall": 80.22
       },
       "sha": "239e8469223b06b226ea625dc187860a51d75257",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
+    },
+    "loop-closure/CityCentre": {
+      "metrics": {
+        "recall": 77.54
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "loop-closure/UdeS_1Hz": {
+      "metrics": {
+        "recall": 2.09
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/00": {
+      "metrics": {
+        "t_err": 0.695144,
+        "r_err": 0.002834,
+        "trans_rmse": 1.108295
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/01": {
+      "metrics": {
+        "t_err": 3.789882,
+        "r_err": 0.002884,
+        "trans_rmse": 32.880173
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/02": {
+      "metrics": {
+        "t_err": 0.850349,
+        "r_err": 0.002742,
+        "trans_rmse": 5.471302
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/03": {
+      "metrics": {
+        "t_err": 1.065296,
+        "r_err": 0.003336,
+        "trans_rmse": 1.454708
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/04": {
+      "metrics": {
+        "t_err": 1.5962,
+        "r_err": 0.001224,
+        "trans_rmse": 1.729104
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/05": {
+      "metrics": {
+        "t_err": 0.74459,
+        "r_err": 0.001945,
+        "trans_rmse": 1.712576
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/06": {
+      "metrics": {
+        "t_err": 1.004927,
+        "r_err": 0.00185,
+        "trans_rmse": 2.064573
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/07": {
+      "metrics": {
+        "t_err": 0.578458,
+        "r_err": 0.003271,
+        "trans_rmse": 0.525521
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/08": {
+      "metrics": {
+        "t_err": 1.190522,
+        "r_err": 0.00306,
+        "trans_rmse": 3.632799
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/09": {
+      "metrics": {
+        "t_err": 1.317011,
+        "r_err": 0.002925,
+        "trans_rmse": 3.210235
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "kitti/10": {
+      "metrics": {
+        "t_err": 0.594169,
+        "r_err": 0.00277,
+        "trans_rmse": 1.002018
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/MH_01_easy": {
+      "metrics": {
+        "trans_rmse": 0.025595,
+        "rot_rmse": 1.375768
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/MH_02_easy": {
+      "metrics": {
+        "trans_rmse": 0.01603,
+        "rot_rmse": 1.147984
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/MH_03_medium": {
+      "metrics": {
+        "trans_rmse": 0.045763,
+        "rot_rmse": 1.509481
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/MH_04_difficult": {
+      "metrics": {
+        "trans_rmse": 0.136401,
+        "rot_rmse": 2.031893
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/MH_05_difficult": {
+      "metrics": {
+        "trans_rmse": 0.091737,
+        "rot_rmse": 0.930261
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V1_01_easy": {
+      "metrics": {
+        "trans_rmse": 0.076384,
+        "rot_rmse": 4.712035
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V1_02_medium": {
+      "metrics": {
+        "trans_rmse": 0.048329,
+        "rot_rmse": 3.132314
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V1_03_difficult": {
+      "metrics": {
+        "trans_rmse": 0.239542,
+        "rot_rmse": 5.327697
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V2_01_easy": {
+      "metrics": {
+        "trans_rmse": 0.099419,
+        "rot_rmse": 1.756522
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V2_02_medium": {
+      "metrics": {
+        "trans_rmse": 0.305673,
+        "rot_rmse": 3.869367
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "euroc/V2_03_difficult": {
+      "metrics": {
+        "trans_rmse": 0.0,
+        "rot_rmse": 0.0
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg1_360": {
+      "metrics": {
+        "trans_rmse": 0.358199,
+        "rot_rmse": 37.879742
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg1_desk": {
+      "metrics": {
+        "trans_rmse": 0.035807,
+        "rot_rmse": 2.957703
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg1_desk2": {
+      "metrics": {
+        "trans_rmse": 0.049115,
+        "rot_rmse": 2.893728
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg1_room": {
+      "metrics": {
+        "trans_rmse": 0.121959,
+        "rot_rmse": 3.878438
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg1_rpy": {
+      "metrics": {
+        "trans_rmse": 0.097701,
+        "rot_rmse": 17.28224
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg2_desk": {
+      "metrics": {
+        "trans_rmse": 0.116076,
+        "rot_rmse": 1.517246
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg2_xyz": {
+      "metrics": {
+        "trans_rmse": 0.015425,
+        "rot_rmse": 1.90373
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
+    },
+    "tum/rgbd_dataset_freiburg3_long_office_household": {
+      "metrics": {
+        "trans_rmse": 0.023267,
+        "rot_rmse": 1.016599
+      },
+      "sha": "239e8469223b06b226ea625dc187860a51d75257",
+      "date": "2026-12-06"
     }
   }
 }
